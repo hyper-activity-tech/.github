@@ -1,65 +1,73 @@
 # HyperActivity
 
-**Technology consulting built for ambitious projects and the engineers who make them possible.**
+<!-- CDN reserved (brand/site host): https://cdn.hyperactivity.studio/org/github/profile/hero.png -->
+<!-- CDN reserved (optional dark): https://cdn.hyperactivity.studio/org/github/profile/hero-dark.png -->
 
-HyperActivity connects organizations with skilled software engineers, then provides the planning, technical leadership, and delivery structure needed to turn complex requirements into dependable software.
+**Technology consulting** that makes emerging technology usable — with people
+still in charge of it.
 
-We believe strong software comes from more than matching a résumé to a role. It comes from aligning the right people around a clear outcome—and giving them the tools, context, and support to do excellent work.
+HyperActivity builds the usable surface between new capability and the people
+who operate it: interfaces where evidence stays visible and human judgment
+stays in charge. That includes AI, and increasingly it means agents.
+Consulting is the public offer today. A professional guild for technologists
+and an agentic operating platform follow only when consulting evidence
+supports them.
 
-## What we do
+**Website:** [hyperactivity.studio](https://hyperactivity.studio)  
+**Contact:** [Start a conversation](https://hyperactivity.studio/start)
 
-- **Technical consulting** — Translate business goals into practical product and engineering strategies.
-- **Project planning** — Define scope, architecture, milestones, team composition, and delivery expectations.
-- **Engineering teams** — Assemble software professionals around the needs, timeline, and budget of each project.
-- **Product delivery** — Guide implementation from discovery and prototyping through launch and ongoing improvement.
-- **Professional development** — Help engineers strengthen their skills, access shared resources, and pursue meaningful project opportunities.
+## Mission
 
-## How HyperActivity works
+> HyperActivity makes new technology usable — interfaces where people can see
+> what a system did, judge it, and stay in charge of it — while advancing the
+> technology profession through education, standards, and professional
+> collaboration.
 
-### For clients
+## What we offer
 
-Bring us the problem, requirements, constraints, timeline, and budget. HyperActivity evaluates the work, develops a delivery plan, identifies the capabilities required, and coordinates the engineering team.
+- **Frontend and UI architecture** — Coherent interface systems that make
+  complex workflows and consequential decisions legible.
+- **Agentic UI** — Approval surfaces for systems that act: evidence visible,
+  control human, history understandable.
+- **Software architecture consulting** — Boundaries, seams, and architecture
+  your own engineers can carry.
 
-### For software engineers
+Consulting is the open door. Membership programs, education, and platform
+products are not public offers until their readiness gates are met.
 
-HyperActivity is developing a membership-based professional community with access to training, software resources, project opportunities, collaborative tools, and a network of peers.
+<details>
+<summary>Direction beyond consulting</summary>
 
-### For every project
+HyperActivity is one institution with three connected capabilities. Only
+consulting is offered publicly today.
 
-We prioritize:
+1. **Technology consulting** — current public focus.
+2. **Professional guild for technologists** — evidence-gated; not a public offer.
+3. **Agentic operating platform** — emerging internal capability before any
+   broader product.
 
-- Clear ownership and transparent expectations
-- Architecture that fits the problem
-- Accessible, human-centered user experiences
-- Security, privacy, and responsible technology
-- Sustainable engineering practices
-- Fair, respectful professional collaboration
+Later-stage programs will not be presented as established before those gates
+are met. Commercial terms are not published here.
 
-## Areas of focus
+</details>
 
-Our interests span modern software and emerging product experiences, including:
+<details>
+<summary>How we work</summary>
 
-- Web applications and digital platforms
-- User interface engineering and design systems
-- AI-enabled and agentic user experiences
-- Cloud, platform, and systems architecture
-- Workflow automation and business tooling
-- Technical modernization and product strategy
+- Frame the decision or workflow that must improve before selecting models,
+  tools, or interfaces.
+- Keep senior practitioners close to architecture, implementation,
+  evaluation, and the people who own the result.
+- Make goals, plans, evidence, uncertainty, and next actions visible.
+- Require explicit human approval for consequential actions.
+- Prefer architecture that teams can understand and operate.
 
-## What we are building
-
-HyperActivity is building an alternative to conventional staffing: a consulting network where clients receive accountable project leadership and engineers participate as valued stakeholders in a professional community.
-
-This organization will host our open-source tools, technical experiments, reference architectures, design systems, and selected project work.
+</details>
 
 ## Work with us
 
-**Have a project?** Tell us what you want to build, why it matters, and what constraints we should understand.
+Have a usable-technology initiative? Share the outcome you need, the
+constraints you face, and the decisions that must remain accountable.
 
-**Are you a software engineer?** Introduce yourself, share your specialties and interests, and tell us what kind of work you want to pursue.
-
-> HyperActivity is in active development. More information about services, membership, and collaboration opportunities is coming soon.
-
----
-
-© HyperActivity. Building better systems through better collaboration.
+[Start a conversation](https://hyperactivity.studio/start) or visit
+[hyperactivity.studio](https://hyperactivity.studio).
