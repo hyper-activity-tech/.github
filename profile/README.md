@@ -1,7 +1,7 @@
 # HyperActivity
 
-<!-- CDN reserved (brand/site host): https://cdn.hyperactivity.studio/org/github/profile/hero.png -->
-<!-- CDN reserved (optional dark): https://cdn.hyperactivity.studio/org/github/profile/hero-dark.png -->
+<!-- CDN reserved (brand/site host): https://cdn.hyperactivity.studio/org/p/hero.png -->
+<!-- CDN reserved (optional dark): https://cdn.hyperactivity.studio/org/p/hero-dark.png -->
 
 **Technology consulting** that makes emerging technology usable — with people
 still in charge of it.

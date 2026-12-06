@@ -18,12 +18,16 @@ Brand and org chrome objects are reserved on the brand/site CDN host (not the
 hashed `/_nuxt` shared CDN):
 
 ```text
-https://cdn.hyperactivity.studio/org/github/profile/hero.png
-https://cdn.hyperactivity.studio/org/github/profile/hero-dark.png
-https://cdn.hyperactivity.studio/org/github/social/<repo>.png
-https://cdn.hyperactivity.studio/org/github/readme/<repo>/hero.png
-https://cdn.hyperactivity.studio/org/github/readme/shared/placeholder.svg
+https://cdn.hyperactivity.studio/org/p/hero.png
+https://cdn.hyperactivity.studio/org/p/hero-dark.png
+https://cdn.hyperactivity.studio/org/s/<repo>.png
+https://cdn.hyperactivity.studio/org/r/<repo>/hero.png
+https://cdn.hyperactivity.studio/org/r/shared/placeholder.svg
 ```
+
+`p` = profile, `s` = social, `r` = readme. Paths stay brand-neutral (no
+host-specific `/github/` segment). Staging notes live in the private
+`hyperactivity` repo under `docs/github/`.
 
 Until those objects are published, Markdown keeps HTML comments (and this
 list) so URLs stay stable. Do not invent product screenshots in this repo.
