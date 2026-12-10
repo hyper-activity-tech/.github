@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://hyperactivity.studio/org/p/hero.png" alt="HyperActivity" width="100%" />
+</p>
+
 # HyperActivity
 
 **Technology consulting** that makes emerging technology usable — with people
